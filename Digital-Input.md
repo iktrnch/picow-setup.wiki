@@ -1,4 +1,4 @@
-#### There is two methods in `pins.hpp` providing read and write functionality
+**There is one class in `pins.hpp` providing read and write functionality**
 ### PinIn(pin)
 - This class instantiates an object with a specified pin
 - Use `PinIn.get()` to get the `bool` value from the pin assigned to an object
